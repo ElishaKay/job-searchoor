@@ -17,6 +17,10 @@ keywords (string[], optional): Keywords to filter jobs by
 excludeKeywords (string[], optional): Keywords to exclude from the jobs
 isRemote (boolean, optional): Whether to filter jobs by remote work
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/0xdaef0f-job-searchoor).
+
 ## Usage with Claude Desktop
 
 Add this to your claude_desktop_config.json:
